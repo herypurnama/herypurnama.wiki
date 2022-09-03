@@ -4,3 +4,4 @@ Welcome to the herypurnama wiki!
 --- | --- | ---
 Hery Purnama | jl. Abc 123 | Bandung
 
+![Team work](https://raw.githubusercontent.com/herypurnama/herypurnama/main/7.jpg)
